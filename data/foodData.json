@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_1.png",
+    "alt": "Homemade pizza with cheese, pineapple chunks, red onions, and fresh cilantro",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "50%"
+  },
+  {
+    "id": 2,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_2.png",
+    "alt": "Cheese-loaded homemade pizza slice with melted mozzarella",
+    "price": 123,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": ""
+  },
+  {
+    "id": 3,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_3.png",
+    "alt": "Thin crust pizza with pepperoni, black olives, tomato slices, and basil leaves",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "20%"
+  },
+  {
+    "id": 4,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_4.png",
+    "alt": "Round homemade pizza topped with mushrooms, peppers, and fresh herbs",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": ""
+  },
+  {
+    "id": 5,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_5.png",
+    "alt": "Boxed pizza with melted cheese, tomato sauce, and oregano seasoning",
+    "price": 19,
+    "currency": "USD",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "50%"
+  },
+  {
+    "id": 6,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_6.png",
+    "alt": "Pizza with spinach leaves, melted cheese, and rustic tomato base",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": ""
+  },
+  {
+    "id": 7,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_7.png",
+    "alt": "Wood-fired pizza with pepperoni slices, olives, and melted cheese",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "20%"
+  },
+  {
+    "id": 8,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_8.png",
+    "alt": "Crispy thin crust pizza with barbecue sauce drizzled over cheese topping",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "50%"
+  },
+  {
+    "id": 9,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_1.png",
+    "alt": "Homemade pizza with cheese, pineapple chunks, red onions, and fresh cilantro",
+    "price": 190,
+    "currency": "USD",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "50%"
+  },
+  {
+    "id": 10,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_2.png",
+    "alt": "Cheese-loaded homemade pizza slice with melted mozzarella",
+    "price": 123,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": ""
+  },
+  {
+    "id": 11,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_3.png",
+    "alt": "Thin crust pizza with pepperoni, black olives, tomato slices, and basil leaves",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": "20%"
+  },
+  {
+    "id": 12,
+    "name": "Homemade Pizza",
+    "image": "../image/pizza_image_4.png",
+    "alt": "Round homemade pizza topped with mushrooms, peppers, and fresh herbs",
+    "price": 190,
+    "currency": "INR",
+    "rating": 4.7,
+    "deliveryTime": "50-79 min",
+    "discount": ""
+  }
+]
